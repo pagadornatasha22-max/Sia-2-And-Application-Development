@@ -63,8 +63,4 @@ Overall, the application demonstrates system integration by combining authentica
 ---
 
 
----
 
-## 📌 Notes
-This repository is created as part of academic requirements for Application Development and SIA 2.  
-All files are organized and uploaded for submission purposes.
